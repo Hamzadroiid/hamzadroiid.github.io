@@ -1,8 +1,178 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hamzadroiid apps</title>
-<style>body{font-family:-apple-system,system-ui,sans-serif;max-width:640px;margin:60px auto;padding:0 20px;color:#2c2c2a}</style></head>
-<body><h1>Hamzadroiid apps</h1>
-<h2>Grido: Daily Logic Puzzles</h2>
-<p>Three relaxing logic grids every day. <a href="grido/privacy.html">Privacy policy</a></p>
-</body></html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Hamza, créateur d’apps</title>
+<meta name="claude:search" content="Portfolio interactif de Hamza, développeur full stack : apps mobiles, SaaS, back-end, IA. On défile à travers quatre mondes 3D : son nom dévoré par un chrome noir liquide, un pays à colorier avec Doudou, un café où l’on scanne des cartes de fidélité, un palais de nuit aux lanternes. Expérience WebGL plein écran.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Hamza, développeur full stack : apps mobiles, SaaS, back-end et IA. Un portfolio qui se touche.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Bricolage+Grotesque:wght@800&family=Fraunces:opsz,wght@9..144,500&family=Fredoka:wght@600&family=Rethink+Sans:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav aria-label="Navigation"><div></div><button id="son" aria-pressed="false">Son</button></nav>
+
+<main>
+<!-- Ajouter un projet : une section « monde » après MYNOUR, un fichier js/monde-*.js, une « bande » plus bas. Voir README.md -->
+<div id="voyage">
+  <div id="ecran">
+    <div class="porte3d">
+      <div id="scene">
+        <canvas aria-label="Le nom HAMZA en grandes lettres en relief, dévoré par une matière noire et chromée, puis trois mondes en 3D : un pays à colorier, un café, un palais la nuit"></canvas>
+        <a class="perso" href="#doodleme">DoodleMe</a><a class="perso" href="#fidou">FIDOU</a><a class="perso" href="#mynour">MYNOUR</a>
+      </div>
+    </div>
+
+    <section class="monde" id="m-accueil" data-nom="Hamza" data-ancre="accueil" aria-label="Accueil">
+      <div class="intro">
+        <h1>Développeur full stack. De la première idée jusqu’à l’App Store.</h1>
+        <div><p>Apps mobiles, SaaS, API, IA : bienvenue dans mon monde. Clique sur les lettres, la matière réagit. Puis descends.</p>
+        <button id="blanc">Faire fuir le noir</button></div>
+      </div>
+      <div class="etapes">
+        <article>
+          <h2>Des apps mobiles</h2>
+          <p>Une seule base de code, et une vraie app sur l’iPhone.</p>
+          <ul><li>Caméra, scan de QR code, dictée vocale</li><li>Notifications push et cartes Apple Wallet signées</li><li>Build, fiche, validation Apple : je gère jusqu’à la sortie</li></ul>
+          <p class="outil">React Native, Expo, Capacitor, TypeScript</p>
+        </article>
+        <article>
+          <h2>Des SaaS de bout en bout</h2>
+          <p>Le site public, l’espace client et le tableau de bord, dans un même produit.</p>
+          <ul><li>Comptes, et plusieurs établissements par compte</li><li>Données cloisonnées par client, jusque dans la base</li><li>E-mails automatiques et suppression des données, façon RGPD</li></ul>
+          <p class="outil">Next.js, React, Tailwind CSS, Supabase</p>
+        </article>
+        <article>
+          <h2>Le <span class="uni">back-end</span> qui tient</h2>
+          <p>Ce qu’on ne voit pas, et qui doit marcher même quand le réseau lâche.</p>
+          <ul><li>API sans doublon, même si la requête repart</li><li>Transactions, files d’attente, cache</li><li>Tests de bout en bout sur une base jetable</li></ul>
+          <p class="outil">Node.js, Express, PostgreSQL, SQLite, Drizzle, Docker</p>
+        </article>
+        <article>
+          <h2>De l’IA utile</h2>
+          <p>Branchée dans le produit, avec des <span class="uni">garde-fous</span> autour.</p>
+          <ul><li>Image, texte et voix dans une même chaîne</li><li>Contrôle qualité et filtrage automatiques</li><li>Résultats partagés, pour ne pas payer deux fois</li></ul>
+          <p class="outil">Cloudflare Workers AI, FLUX, Gemma, Whisper</p>
+        </article>
+        <article>
+          <h2>Et ça décolle</h2>
+          <p>Un projet compte quand des gens peuvent l’ouvrir. Les miens sont en ligne, et la liste s’allonge.</p>
+          <p class="outil">App Store, Vercel, Render, Cloudflare</p>
+          <p class="liens"><a href="#doodleme">Voir les projets</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="monde" id="m-doodleme" data-nom="DoodleMe" data-ancre="doodleme" aria-labelledby="t-dm">
+      <div class="dit" data-de="1" data-a="1.75">
+        <h2 id="t-dm"><img src="img/doodleme-logo.png" alt="DoodleMe" width="1000" height="386"></h2>
+        <p>Un enfant raconte une idée, l’IA en fait un coloriage. Voici Doudou, son guide : clique quelque part, il y court et la couleur pousse.</p>
+        <p class="liens"><a href="https://apps.apple.com/fr/app/doodleme-coloriages-magiques/id6842189250">Voir sur l’App Store</a><a href="https://doodleme.fr">doodleme.fr</a></p>
+      </div>
+      <div class="gestes" data-de="2.1" data-a="2.85"><div class="pots" role="group" aria-label="Couleurs pour la feuille"></div><button id="autre">Autre dessin</button><button id="gomme">Rendre le pays blanc</button></div>
+    </section>
+
+    <section class="monde" id="m-fidou" data-nom="FIDOU" data-ancre="fidou" aria-labelledby="t-fi">
+      <div class="dit" data-de="1" data-a="1.75">
+        <h2 id="t-fi">FIDOU</h2>
+        <p>La carte de fidélité des petits commerces, dans l’Apple Wallet. Le client tend son téléphone, le commerçant scanne, le tampon tombe.</p>
+        <p class="liens"><a href="https://fidou.app">fidou.app</a></p>
+      </div>
+      <div class="gestes" data-de="1" data-a="2.85"><p class="bulle" role="status"></p><button id="scanner">Scanner le suivant</button></div>
+    </section>
+
+    <section class="monde" id="m-mynour" data-nom="MYNOUR" data-ancre="mynour" aria-labelledby="t-my">
+      <div class="dit" data-de="1" data-a="1.65">
+        <h2 id="t-my">MYNOUR</h2>
+        <p>Nour veut dire lumière. Une app en français pour lire, écouter, comprendre et mémoriser le Coran, un peu chaque jour, sans compte à créer.</p>
+        <p class="liens"><a href="https://mynour.app">mynour.app</a></p>
+      </div>
+      <div class="verset" data-de="2.3" data-a="9"><blockquote>
+          <p lang="ar" dir="rtl">فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا</p>
+          <p>Sache qu’il n’est d’épreuve qui ne soit suivie d’une délivrance.</p>
+          <cite>Ash-Sharh, 94:5. Traduction Rachid Maach, QuranEnc.com, v1.0.3</cite>
+        </blockquote></div>
+      <div class="gestes" data-de="1" data-a="9"><p class="etat" role="status"></p><button id="allumer">Allumer une lanterne</button></div>
+    </section>
+  </div>
+</div>
+
+<section class="dessous">
+  <h2>Ça a l’air simple. Voici ce qu’il a fallu résoudre.</h2>
+</section>
+
+<section class="bande dm">
+  <div class="photos trois">
+    <img src="img/dm-creer.png" alt="L’écran Créer de DoodleMe" width="414" height="900" loading="lazy">
+    <img src="img/dm-atelier.png" alt="L’atelier de coloriage" width="414" height="900" loading="lazy">
+    <img src="img/dm-livre.png" alt="Le livre de l’enfant" width="414" height="900" loading="lazy">
+  </div>
+  <div>
+    <h3>DoodleMe : faire d’une image d’IA un vrai coloriage</h3>
+    <dl>
+      <dt>Un modèle d’image ne sait pas faire un coloriage</dt><dd>Le serveur nettoie chaque dessin : noir et blanc pur, contours épaissis. Un contrôle qualité mesure la part de noir et relance le dessin s’il est trop sombre.</dd>
+      <dt>Le pot de peinture répond tout de suite</dt><dd>Les zones fermées sont calculées une seule fois à l’ouverture. Remplir devient une simple recherche. Le chevalet plus haut reprend ce principe.</dd>
+      <dt>Les enfants d’abord</dt><dd>Aucun compte, aucune publicité, contrôle parental et trois niveaux de filtrage des idées.</dd>
+    </dl>
+    <p class="stack">React 19, TypeScript, Capacitor, Node.js, SQLite, Cloudflare Workers AI</p>
+  </div>
+</section>
+
+<section class="bande fi">
+  <div class="photos deux">
+    <img src="img/fidou-site.jpg" alt="La page d’accueil de fidou.app" width="1280" height="800" loading="lazy">
+    <img src="img/fidou-mobile.jpg" alt="fidou.app sur téléphone" width="480" height="1038" loading="lazy">
+  </div>
+  <div>
+    <h3>FIDOU : parler à l’Apple Wallet sans intermédiaire</h3>
+    <dl>
+      <dt>Les cartes sont signées maison</dt><dd>Le serveur construit chaque fichier .pkpass, dessine les tampons dans l’image et signe le tout avec le certificat Apple.</dd>
+      <dt>Une carte déjà installée se met à jour seule</dt><dd>À chaque tampon, une notification Apple réveille l’iPhone, qui télécharge la nouvelle version.</dd>
+      <dt>Un tampon ne compte jamais double</dt><dd>Si le réseau coupe au comptoir et que la requête repart, un identifiant unique évite le doublon.</dd>
+    </dl>
+    <p class="stack">Next.js 16, React Native, Expo, TypeScript, Supabase, PostgreSQL, Drizzle</p>
+  </div>
+</section>
+
+<section class="bande my">
+  <div class="photos trois">
+    <img src="img/mynour-apprendre.jpg" alt="L’écran Apprendre de MYNOUR" width="480" height="1038" loading="lazy">
+    <img src="img/mynour-accueil.jpg" alt="L’accueil de MYNOUR" width="480" height="1038" loading="lazy">
+    <img src="img/mynour-hafiz.jpg" alt="HAFIZ, le programme de mémorisation" width="480" height="1038" loading="lazy">
+  </div>
+  <div>
+    <h3>MYNOUR : un texte qu’on n’a pas le droit d’abîmer</h3>
+    <dl>
+      <dt>6 236 versets, vérifiés par script</dt><dd>Si le compte n’y est pas, ou si le texte reçu contient un préfixe inattendu, la préparation des données s’arrête.</dd>
+      <dt>Des révisions qui s’espacent</dt><dd>Un verset récité sans faute revient de plus en plus tard. Un oubli le ramène au lendemain.
+        <span class="paliers"></span></dd>
+      <dt>La progression reste chez toi</dt><dd>Lecture, favoris et mémorisation sont enregistrés sur l’appareil, avec une sauvegarde à exporter.</dd>
+    </dl>
+    <p class="stack">React, TypeScript, Vite, Cloudflare Workers, D1</p>
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="porte3d"></div>
+  <div class="intro">
+    <h2>Tu as laissé des traces. Et si on faisait la suite ensemble ?</h2>
+    <p class="liens"><a href="https://github.com/Hamzadroiid">Me trouver sur GitHub</a><a href="#accueil">Revenir au début</a></p>
+  </div>
+</footer>
+
+<script src="js/images.js"></script>
+<script src="js/son.js"></script>
+<script src="js/three.min.js"></script>
+<script src="js/voyage.js"></script>
+<script src="js/atelier.js"></script>
+<script src="js/coloriage.js"></script>
+<script src="js/monde-hamza.js"></script>
+<script src="js/monde-doodle.js"></script>
+<script src="js/monde-fidou.js"></script>
+<script src="js/monde-mynour.js"></script>
+<script src="js/theatre.js"></script>
+</body>
+</html>
