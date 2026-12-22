@@ -110,3 +110,5 @@ footer .liens{justify-content:flex-end}
 @media(max-width:440px){nav button{display:none}nav a{padding:0 9px;font-size:13.5px}}
 
 #m-accueil .intro,.etapes article{will-change:opacity,transform}
+
+.attente{position:absolute;left:0;right:0;top:38%;text-align:center;font-weight:600;pointer-events:none;animation:souffle 1.6s ease-in-out infinite alternate}@keyframes souffle{from{opacity:.35}}@media(prefers-reduced-motion:reduce){.attente{animation:none}}

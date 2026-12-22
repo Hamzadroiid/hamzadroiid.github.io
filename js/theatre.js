@@ -60,6 +60,6 @@
   // Tout préparer avant le départ, pour éviter les saccades en route
   MONDES.forEach((m, i) => { m.image(0, .016, i ? 1.4 : 0, oeil, false); const vus = [], libres = []; m.scene.traverse(o => { if (!o.visible) { vus.push(o); o.visible = true; } if (o.isMesh && o.frustumCulled) { libres.push(o); o.frustumCulled = false; } }); for (const c of [cibles[0], null]) { rendu.setRenderTarget(c); rendu.render(m.scene, m.cam); } vus.forEach(o => o.visible = false); libres.forEach(o => o.frustumCulled = true); });
   rendu.render(plan, oc);
-  MONDES[0].depart();
+  boite.querySelector('.attente')?.remove(); MONDES[0].depart();
   if (calme) { addEventListener('scroll', reveil, { passive: true }); reveil(); } else { const boucle = ms => { dessiner(ms); requestAnimationFrame(boucle); }; requestAnimationFrame(boucle); }
 }
